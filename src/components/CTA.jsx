@@ -30,7 +30,7 @@ function CTA() {
             </div>
           </div>
 
-          {/* Simple form — wire up action as needed */}
+          {/*  Consult Form */}
           <Card className="rounded-3xl bg-white text-neutral-900">
             <CardHeader>
               <CardTitle>Get a Free Design Consult</CardTitle>
